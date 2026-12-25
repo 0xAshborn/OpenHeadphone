@@ -1,0 +1,218 @@
+[
+  {
+    "bluetoothNames": ["1MORE SonoFlow Pro", "1MORE HQ51"],
+    "modelName": "SonoFlow Pro (HQ51)",
+    "verified": true,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": true,
+    "eqBands": {
+      "hz": [68, 282, 682, 1234, 2013, 3080, 4800, 6794, 9815, 13236],
+      "q": [60, 70, 80, 90, 100, 140, 150, 200, 220, 200],
+      "zero": 1500
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE SonoFlow"],
+    "modelName": "SonoFlow (HC905)",
+    "verified": true,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": false,
+    "eqBands": {
+      "hz": [100, 229, 682, 1232, 2570, 3107, 4641, 6749, 9550, 14500],
+      "q": [80, 80, 80, 90, 140, 140, 150, 180, 110, 60],
+      "zero": 1200
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE SonoFlow SE"],
+    "modelName": "SonoFlow SE (HC306)",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency"],
+    "dualDevice": true,
+    "spatialAudio": false,
+    "eqBands": {
+      "hz": [100, 250, 1000, 1475, 2600, 3700, 5500, 6800, 9550, 13000],
+      "q": [40, 120, 100, 180, 140, 60, 100, 300, 100, 60],
+      "zero": 1200
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE SonoFlow S"],
+    "modelName": "SonoFlow S (HC905S)",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": true,
+    "eqBands": {
+      "hz": [68, 288, 682, 1600, 2000, 3560, 4800, 7192, 9300, 13236],
+      "q": [60, 70, 80, 90, 100, 140, 150, 200, 220, 200],
+      "zero": 1500
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE SonoFlow QC30"],
+    "modelName": "SonoFlow QC30",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": true,
+    "eqBands": {
+      "hz": [68, 288, 682, 1600, 2000, 3560, 4800, 7400, 9308, 13236],
+      "q": [60, 70, 80, 90, 100, 140, 150, 200, 220, 200],
+      "zero": 1500
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE HQ60"],
+    "modelName": "HQ60",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": true,
+    "eqBands": {
+      "hz": [76, 260, 680, 1200, 2200, 3200, 4800, 7300, 10000, 13000],
+      "q": [130, 80, 90, 100, 120, 220, 120, 160, 200, 200],
+      "zero": 1500
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE HQ36"],
+    "modelName": "HQ36",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": false,
+    "eqBands": {
+      "hz": [74, 200, 800, 1200, 2000, 3200, 4800, 6700, 11000, 13500],
+      "q": [80, 200, 110, 70, 90, 80, 150, 100, 200, 200],
+      "zero": 1500
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE HQ31"],
+    "modelName": "HQ31",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": true,
+    "eqBands": {
+      "hz": [68, 288, 682, 1600, 2000, 3560, 4800, 7192, 9300, 13236],
+      "q": [60, 70, 80, 90, 100, 140, 150, 200, 220, 200],
+      "zero": 1500
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE HQ20"],
+    "modelName": "HQ20",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency"],
+    "dualDevice": false,
+    "spatialAudio": false,
+    "eqBands": {
+      "hz": [69, 282, 682, 1234, 2013, 3107, 4641, 6794, 9815, 14053],
+      "q": [60, 70, 80, 90, 100, 140, 150, 200, 220, 200],
+      "zero": 1200
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE G50"],
+    "modelName": "G50",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "transparency"],
+    "connectionModes": ["standard", "low_latency", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": true,
+    "eqBands": {
+      "hz": [69, 282, 682, 1234, 2013, 3107, 4641, 6794, 9815, 14053],
+      "q": [60, 70, 80, 90, 100, 140, 150, 200, 220, 200],
+      "zero": 1200
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE PistonBuds PRO", "1MORE PistonBuds PRO Q30"],
+    "modelName": "PistonBuds PRO Q30 (EC305)",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "anc_mild", "wind_reduction", "transparency"],
+    "connectionModes": ["standard", "low_latency"],
+    "dualDevice": true,
+    "spatialAudio": true,
+    "eqBands": {
+      "hz": [20, 65, 160, 360, 800, 2800, 4600, 6000, 8500, 16000],
+      "q": [50, 70, 80, 90, 100, 140, 150, 200, 220, 250],
+      "zero": 1200
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE PistonBuds Pro"],
+    "modelName": "PistonBuds Pro (EC302)",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "wind_reduction", "transparency"],
+    "connectionModes": ["standard", "low_latency"],
+    "dualDevice": false,
+    "spatialAudio": false,
+    "eqBands": {
+      "hz": [100, 229, 682, 1232, 2570, 3107, 4641, 6749, 9550, 14500],
+      "q": [80, 80, 80, 90, 140, 140, 150, 180, 110, 60],
+      "zero": 1200
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE Aero"],
+    "modelName": "Aero (ES903)",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "anc_mild", "wind_reduction", "transparency"],
+    "connectionModes": ["standard", "low_latency"],
+    "dualDevice": true,
+    "spatialAudio": true,
+    "eqBands": {
+      "hz": [69, 282, 682, 1234, 2013, 3107, 4641, 6794, 9815, 14053],
+      "q": [60, 70, 80, 90, 100, 140, 150, 200, 220, 200],
+      "zero": 1200
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE EVO"],
+    "modelName": "EVO (EH902)",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "anc_mild", "wind_reduction", "transparency"],
+    "connectionModes": ["standard", "ldac"],
+    "dualDevice": true,
+    "spatialAudio": false,
+    "eqBands": {
+      "hz": [69, 282, 682, 1234, 2013, 3107, 4641, 6794, 9815, 14053],
+      "q": [60, 70, 80, 90, 100, 140, 150, 200, 220, 200],
+      "zero": 1200
+    }
+  },
+  {
+    "bluetoothNames": ["1MORE ComfoBuds Pro"],
+    "modelName": "ComfoBuds Pro (ES901)",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "anc_mild", "wind_reduction", "transparency"],
+    "connectionModes": ["standard"],
+    "dualDevice": false,
+    "spatialAudio": false,
+    "eqBands": null
+  },
+  {
+    "bluetoothNames": ["1MORE ComfoBuds Mini"],
+    "modelName": "ComfoBuds Mini (ES603)",
+    "verified": false,
+    "listenModes": ["off", "anc_strong", "anc_mild", "wind_reduction", "transparency"],
+    "connectionModes": ["standard"],
+    "dualDevice": false,
+    "spatialAudio": false,
+    "eqBands": null
+  }
+]
