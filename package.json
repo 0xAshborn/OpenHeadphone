@@ -1,7 +1,7 @@
 {
   "name": "openheadphone",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Open-source universal desktop app to configure Bluetooth headphones (1MORE SonoFlow, Sony WH-1000XM4, and community drivers).",
   "type": "module",
   "scripts": {
