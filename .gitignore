@@ -15,3 +15,6 @@ Thumbs.db
 .vscode/
 .idea/
 *.log
+
+#X launchpad
+x-launch-posts.txt

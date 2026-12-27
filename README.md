@@ -7,7 +7,7 @@ Built with **Tauri v2 (Rust)** + **React / TypeScript / Tailwind CSS v4 / shadcn
 ## Highlights
 
 - **macOS-Inspired Native Desktop UI**: Crisp Light Mode and **True OLED Black** Dark Mode (`#000000`) built with **shadcn/ui** & Radix primitives, frameless window chrome, and native right-click handling.
-- **3D Product Renders & Colorway Picker**: 54 optimized transparent WebP mockups across 27 1MORE & Xiaomi/Redmi models with per-device colorway swatches saved locally.
+- **3D Product Renders & Colorway Picker**: 111 optimized transparent WebP mockups across all 46 supported 1MORE, Xiaomi/Redmi, Sony, and Anker Soundcore models with per-device colorway swatches saved locally.
 - **Real Bluetooth Hardware Control**: Zero cloud accounts, zero telemetry, direct Classic Bluetooth RFCOMM communication on Windows.
 
 ## Supported Devices
